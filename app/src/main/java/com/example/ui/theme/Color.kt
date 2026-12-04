@@ -1,0 +1,37 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Rolls-Royce Obsidian (Dark Mode — Default)
+val ObsidianBackground = Color(0xFF09090B)
+val ObsidianSurface = Color(0xFF121216)
+val ObsidianSurfaceElevated = Color(0xFF1A1A20)
+val ObsidianSurfaceSubtle = Color(0xFF16161B)
+val ChampagneGold = Color(0xFFD4AF37)
+val ChampagneGoldSoft = Color(0xFFE7CA6B)
+val ChampagneGoldBorder = Color(0x40D4AF37)
+val ChampagneGoldSubtle = Color(0x1FD4AF37)
+val ObsidianOnBackground = Color(0xFFF4F4F5)
+val ObsidianOnSurfaceMuted = Color(0xFFA1A1AA)
+val ObsidianOnPrimary = Color(0xFF09090B)
+
+// Carrara Marble (Light Mode — Toggleable)
+val CarraraBackground = Color(0xFFF7F6F2)
+val CarraraSurface = Color(0xFFFFFFFF)
+val CarraraSurfaceElevated = Color(0xFFF0EDE5)
+val CarraraSurfaceSubtle = Color(0xFFECE8DF)
+val BronzeGold = Color(0xFFB08D28)
+val BronzeGoldSoft = Color(0xFFC8A43F)
+val BronzeGoldBorder = Color(0x4DB08D28)
+val BronzeGoldSubtle = Color(0x1AB08D28)
+val CarraraOnBackground = Color(0xFF141418)
+val CarraraOnSurfaceMuted = Color(0xFF5D5A53)
+val CarraraOnPrimary = Color(0xFFFFFFFF)
+
+// Semantic Accents (Shared Luxury Palette)
+val EmeraldSuccess = Color(0xFF10B981)
+val EmeraldSuccessSoft = Color(0x2410B981)
+val CrimsonDeficit = Color(0xFFEF4444)
+val CrimsonDeficitSoft = Color(0x24EF4444)
+val AmberWarning = Color(0xFFF59E0B)
+val AmberWarningSoft = Color(0x24F59E0B)

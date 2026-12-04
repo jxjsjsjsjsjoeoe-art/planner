@@ -1,0 +1,6 @@
+{
+  "name": "پلنر تحصیلی اوج",
+  "description": "پلنر تحصیلی لوکس و کاملاً آفلاین با تقویم جلالی، تایمر پومودورو، ردیاب عادت‌ها، مدیریت دروس و آزمون‌ها و نمودارهای تحلیلی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
